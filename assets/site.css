@@ -1669,3 +1669,20 @@ body { background: var(--bg); color: var(--text); }
   background: radial-gradient(700px 400px at 90% 0%, rgba(255, 107, 74, .1), transparent 70%), #0e131c; color: var(--text); }
 #kak .section-head::before { -webkit-text-stroke: 1px rgba(255, 255, 255, .12); }
 #kak .btn--primary { background: var(--coral); color: #fff; }
+
+/* ---------- Sales CRM: бутон в менюто и ивица „Наш софтуер“ (Стоян, 2026-11-26) ---------- */
+.nav__links .nav__crm, .nav__mobile .nav__crm { color: var(--mint); font-weight: 600; }
+.nav__links .nav__crm { padding: 4px 10px; border: 1px solid rgba(94, 234, 212, .35); border-radius: 999px; }
+.nav__links .nav__crm:hover { color: var(--text); border-color: var(--mint); }
+.crm-band__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 48px; align-items: center; padding: 40px; border: 1px solid var(--border); border-radius: calc(var(--r-card) + 8px); background: radial-gradient(120% 140% at 100% 0%, rgba(94, 234, 212, .10), transparent 55%), var(--surface); }
+.crm-band__text .lead { margin-top: 12px; }
+.crm-band__points { display: grid; gap: 10px; margin: 22px 0 26px; padding: 0; list-style: none; }
+.crm-band__points li { display: flex; align-items: center; gap: 10px; color: var(--text); }
+.crm-band__points .icon { flex: none; width: 18px; height: 18px; padding: 3px; border-radius: 50%; background: rgba(94, 234, 212, .14); color: var(--mint); }
+.crm-band__text .note { margin-top: 12px; }
+.crm-band__shot { display: block; overflow: hidden; border: 1px solid var(--line-2, var(--border)); border-radius: 14px; background: #fff; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .7); transition: transform .3s; }
+.crm-band__shot:hover { transform: translateY(-3px); }
+.crm-band__shot img { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  .crm-band__in { grid-template-columns: 1fr; gap: 28px; padding: 24px; }
+}
